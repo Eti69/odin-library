@@ -1,0 +1,213 @@
+
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+
+       font-family: 'Poppins', 'Segoe UI', sans-serif;
+}
+
+.container{
+
+    height: 100vh;
+    width: 100vw;
+    display: grid;
+
+    grid-template-rows: 200px 10fr;
+
+
+}
+
+
+
+.header{
+
+
+    background-color: #121616;
+    grid-row: 1/2;
+
+    display: flex;
+
+    flex-direction: row;
+    align-items: center;
+
+    justify-content: space-between;
+
+    padding: 50px;
+
+}
+
+
+
+.content{
+
+
+
+    background-color: #172626;
+    grid-row: 2/3;
+}
+
+.header h1{
+    color: white;
+ 
+}
+
+
+
+.add{
+
+    font-size: 30px;
+
+    padding: 30px;
+
+   
+
+    background-color: rgba(255,255,255,0.2);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-radius: 16px;
+    color: white;
+
+    border: 1px solid rgba(255,255,255,0.3);
+
+    box-shadow: 0 4px 30px rgba 
+    
+}
+
+
+
+.book h1{
+
+    padding: 10px;
+}
+.book{
+    background-color: rgba(255,255,255,0.2);
+    backdrop-filter: blur(100px);
+    -webkit-backdrop-filter: blur(100px);
+    
+    padding: 50px;
+    color: white;
+
+     border-radius: 16px; /* */
+    border: 1px solid rgba(255, 255, 255, 0.3); /* Subtle light border */
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1); /* */
+    
+    display: flex;
+    flex-direction: column;
+
+    justify-content: space-between;
+}
+
+.content{
+    display: grid;
+
+   
+    grid-template-columns: repeat(auto-fill, 400px);
+    gap: 30px;
+    justify-content: center;
+
+    grid-auto-rows: min-content;
+    
+}
+
+.content{
+    padding: 50px;
+}
+
+.book{
+  
+    
+    border-left: 20px solid rgba(255,255,255,0.1);
+
+    
+}
+
+.book h1{
+              /* smaller if needed */
+    word-wrap: break-word;    /* break long words */
+    overflow-wrap: break-word;/* standard property */
+    hyphens: auto;            /* optional, nice hyphenation */
+    margin: 0 0 10px 0;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+    border-radius: 30px;
+    background-color: rgba(255,255,255,0.1);
+    backdrop-filter: blur(40px);
+
+    color: white;
+}
+
+dialog {
+    border-radius: 30px;
+    border: none;          /* remove default border */
+    padding: 0;            /* let form handle padding if you want */
+    background-color: rgba(255,255,255,0.1); /* visible background */
+}
+
+
+form input{
+    border: 1px solid #E5E7EB;
+    border-radius: 10px;
+    height: 30px;
+
+    font-size: 20px;
+
+    background-color: rgba(0,0,0,0.4);
+    color: white;
+
+    padding: 10px;
+
+    margin: 12px;
+
+}
+
+
+form button{
+    border-radius: 15px;
+
+    background-color: rgba(0,0,0,0.4);
+
+    color: white;
+
+    border: 1px solid rgba(255,255,255,0.9);
+
+    margin: 10px;
+
+}
+
+
+.dialog-title{
+    font-size: 30px;
+    font-weight: bold;
+    padding: 10px;
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+
+.book button{
+    
+    margin-top: 30px;
+    padding: 15px;
+
+    font-size: 25px;
+    border-radius: 15px;
+
+
+}
+
+.about{
+ display: flex;
+ flex-direction: column;
+ gap: 15px;
+
+ font-size: 25px;
+}
